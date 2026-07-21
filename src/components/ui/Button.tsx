@@ -7,11 +7,11 @@ type Size = "sm" | "md" | "lg";
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    "bg-primary text-white hover:bg-primary-dark shadow-sm shadow-primary/20",
+    "bg-primary text-white uppercase tracking-wide hover:bg-primary-dark shadow-sm shadow-primary/20",
   secondary:
-    "bg-secondary text-surface hover:bg-secondary-dark shadow-sm shadow-secondary/20",
+    "border-2 border-secondary text-secondary hover:bg-secondary/10",
   outline:
-    "border border-white/20 text-white hover:bg-white/10",
+    "border border-white/25 text-white hover:bg-white/10",
   ghost: "text-primary hover:bg-primary/10",
 };
 
@@ -22,7 +22,7 @@ const sizeClasses: Record<Size, string> = {
 };
 
 const baseClasses =
-  "inline-flex items-center justify-center gap-2 rounded-full font-medium transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary disabled:opacity-50 disabled:pointer-events-none";
+  "inline-flex items-center justify-center gap-2 rounded-lg font-bold transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary disabled:opacity-50 disabled:pointer-events-none";
 
 interface ButtonOwnProps {
   variant?: Variant;

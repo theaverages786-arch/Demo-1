@@ -26,11 +26,28 @@ const config: Config = {
         },
         surface: {
           DEFAULT: "rgb(var(--color-dark) / <alpha-value>)",
+          light: "rgb(var(--color-slate-700) / <alpha-value>)",
         },
+        canvas: {
+          DEFAULT: "rgb(var(--color-gray-50) / <alpha-value>)",
+          soft: "rgb(var(--color-gray-100) / <alpha-value>)",
+        },
+        border: "rgb(var(--color-border) / <alpha-value>)",
+        muted: {
+          DEFAULT: "rgb(var(--color-text-secondary) / <alpha-value>)",
+          dark: "rgb(var(--color-text-muted-dark) / <alpha-value>)",
+        },
+        star: "rgb(var(--color-star) / <alpha-value>)",
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
-        display: ["var(--font-display)", "system-ui", "sans-serif"],
+        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        display: ["var(--font-sans)", "system-ui", "sans-serif"],
+      },
+      boxShadow: {
+        card: "var(--shadow-card)",
+      },
+      maxWidth: {
+        container: "1200px",
       },
       backgroundImage: {
         "hero-pattern":
@@ -40,6 +57,15 @@ const config: Config = {
       },
       backgroundSize: {
         grid: "40px 40px",
+      },
+      keyframes: {
+        "slide-up": {
+          "0%": { opacity: "0", transform: "translateY(16px)" },
+          "100%": { opacity: "1", transform: "translateY(0)" },
+        },
+      },
+      animation: {
+        "slide-up": "slide-up 0.3s ease-out",
       },
     },
   },

@@ -4,20 +4,31 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #22303e;
 
   /* Brand palette (RGB channels, consumed via rgb(var(--x) / <alpha-value>))
      Swap these values when the client's final brand colors arrive —
      component classes (bg-primary, text-secondary, ...) stay unchanged. */
-  --color-primary: 4 106 56; /* #046A38 deep emerald green */
-  --color-primary-dark: 3 61 32; /* #033D20 */
-  --color-primary-light: 16 138 74; /* #108A4A */
+  --color-primary: 98 187 70; /* #62BB46 brand green — CTAs, highlights */
+  --color-primary-dark: 78 166 54; /* #4EA636 hover */
+  --color-primary-light: 234 246 228; /* #EAF6E4 light green tint */
 
-  --color-secondary: 201 162 39; /* #C9A227 gold */
-  --color-secondary-light: 224 190 105; /* #E0BE69 */
-  --color-secondary-dark: 158 126 27; /* #9E7E1B */
+  --color-secondary: 23 162 184; /* #17A2B8 teal — used sparingly */
+  --color-secondary-light: 108 75 180; /* #6C4BB4 purple accent */
+  --color-secondary-dark: 15 118 133; /* #0F7685 teal hover */
 
-  --color-dark: 11 31 23; /* #0B1F17 */
+  --color-dark: 34 48 62; /* #22303E slate — headings, dark sections */
+  --color-slate-700: 60 74 89; /* #3C4A59 */
+
+  --color-gray-50: 245 247 249; /* #F5F7F9 alternating section bg */
+  --color-gray-100: 236 239 243; /* #ECEFF3 card/tab inactive bg */
+  --color-border: 226 232 238; /* #E2E8EE */
+
+  --color-text-secondary: 90 107 123; /* #5A6B7B */
+  --color-text-muted-dark: 174 188 201; /* #AEBCC9 */
+  --color-star: 255 201 60; /* #FFC93C rating stars */
+
+  --shadow-card: 0 8px 28px rgba(34, 48, 62, 0.1);
 }
 
 body {
