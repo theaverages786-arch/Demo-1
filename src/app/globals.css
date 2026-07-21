@@ -5,19 +5,24 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Brand palette (RGB channels, consumed via rgb(var(--x) / <alpha-value>))
+     Swap these values when the client's final brand colors arrive —
+     component classes (bg-primary, text-secondary, ...) stay unchanged. */
+  --color-primary: 4 106 56; /* #046A38 deep emerald green */
+  --color-primary-dark: 3 61 32; /* #033D20 */
+  --color-primary-light: 16 138 74; /* #108A4A */
+
+  --color-secondary: 201 162 39; /* #C9A227 gold */
+  --color-secondary-light: 224 190 105; /* #E0BE69 */
+  --color-secondary-dark: 158 126 27; /* #9E7E1B */
+
+  --color-dark: 11 31 23; /* #0B1F17 */
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
 }
 
 @layer utilities {
